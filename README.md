@@ -11,8 +11,8 @@ python spiel.py
 | Ordner    | Inhalt                          | Verwendung im Code            |
 |-----------|---------------------------------|-------------------------------|
 | `images/` | Bilder (.png), Namen klein!     | `Actor("alien")`              |
-| `sounds/` | Soundeffekte (.wav / .ogg)      | `sounds.explosion.play()`     |
-| `music/`  | Hintergrundmusik (.ogg / .mp3)  | `music.play("thema")`         |
+| `sfx` | Soundeffekte (.wav / .ogg)      | `sounds.explosion.play()`     |
+| `sfx/music`  | Hintergrundmusik (.ogg / .mp3)  | `music.play("thema")`         |
 | `fonts/`  | Schriftarten (.ttf)             | `screen.draw.text(..., fontname="meinfont")` |
 
 Dateinamen: nur Kleinbuchstaben, Zahlen und `_`, keine Leerzeichen oder Umlaute.
