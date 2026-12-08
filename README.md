@@ -1,21 +1,46 @@
-# PGZ_Projekt
-Dies ist ein Gruppenprojekt, welches für die KSK von Daniel und Nils mit der Pygame Zero library programmiert wurde.
+## Agriculture Simulator
 
-## Starten
+This is a group project, that was built by Nils, Daniel from the 29mz. We built an entire Tycoon, in which you can build your own agriculture empire.
+
+## Features
+Buy and plant Seeds, such as wheat, carrots, 
+
+## Installation
+To play this game you will need Python 3.13
+
+```bash
+git clone https://github.com/Daniel46648/PGZ_Projekt
+cd PGZ_Projekt
+python -m venv .venv
+.venv\Scripts\activate
+pip install pgzero
 ```
-py -m pip install pgzero
-python spiel.py
+
+## Start
+```bash
+pgzrun main.py
 ```
 
-## Ordner
-| Ordner    | Inhalt                          | Verwendung im Code            |
-|-----------|---------------------------------|-------------------------------|
-| `images/` | Bilder (.png), Namen klein!     | `Actor("alien")`              |
-| `sfx` | Soundeffekte (.wav / .ogg)      | `sounds.explosion.play()`     |
-| `sfx/music`  | Hintergrundmusik (.ogg / .mp3)  | `music.play("thema")`         |
-| `fonts/`  | Schriftarten (.ttf)             | `screen.draw.text(..., fontname="meinfont")` |
+## Controls
+| Key / Mouse | Action |
+|-------------|--------|
+| Left click  | ...    |
+| ESC         | ...    |
 
-Dateinamen: nur Kleinbuchstaben, Zahlen und `_`, keine Leerzeichen oder Umlaute.
 
-## Steuerung
-Pfeiltasten links/rechts: Meteoren ausweichen. Leertaste nach Game Over: neu starten.
+## Project Structure
+main.py = entry point
+src/ = game logic, appearance
+
+images/ = Graphics
+
+sfx/ = sound effects, music
+
+fonts/ = open source fonts
+
+## Credits
+-Code: Nils Eigenheer, Daniel Köppe
+
+-Graphics:
+
+-Sounds, Music:
