@@ -6,7 +6,7 @@ FULLSCREEN = True
 
 x = 0
 y = 0
-player = Actor("Farmer", (400, 300))
+player = Actor("farmer", (400, 300))
 
 
 def draw():
@@ -22,7 +22,7 @@ def draw():
         player.y += 5
 
 def update():
-
+    pass
 pgzrun.go()    
 
 
