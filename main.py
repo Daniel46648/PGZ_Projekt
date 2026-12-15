@@ -1,4 +1,6 @@
 import pgzrun
+import time
+from src import UI
 
 
 WIDTH = 800
@@ -15,8 +17,16 @@ world_y = 70
 camera_x = 0
 camera_y = 0
 
+#UI section
+money = 100
+sales_history = []
+
 player = Actor("farmer")
 
+def get_money_per_min():
+    global sales_history
+    now = time.time()
+    sales_history.append(now)
 
 def update():
     global world_x, world_y, camera_x, camera_y
@@ -49,6 +59,8 @@ def draw():
     # Welt-Position -> Bildschirm-Position umrechnen, nur zum Zeichnen
     player.pos = (world_x - camera_x, world_y - camera_y)
     player.draw()
+
+    UI.draw_ui(screen, HEIGHT, money, moneypermin)
 
 
 pgzrun.go()
