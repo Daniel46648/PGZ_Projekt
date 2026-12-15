@@ -1,11 +1,10 @@
 from pgzero.builtins import Actor, keyboard, sounds, clock
-
-WIDTH = 800
-HEIGHT = 600
+import pygame
+WIDTH, HEIGHT = pygame.display.get_desktop_sizes()[0]
 
 MAP_WIDTH = 4000
 MAP_HEIGHT = 4000
-SPEED = 5
+SPEED = 8
 
 # Position des Farmers auf der KARTE (Welt-Koordinaten)
 world_x = 100
