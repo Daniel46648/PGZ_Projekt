@@ -1,5 +1,6 @@
 from pgzero.builtins import Actor, keyboard, sounds, clock
 import pygame
+from src import Weizenlogik
 WIDTH, HEIGHT = pygame.display.get_desktop_sizes()[0]
 
 MAP_WIDTH = 4000
@@ -44,6 +45,9 @@ def update():
 def draw(screen):
     # Hintergrund wird um die Kamera verschoben
     screen.blit("background", (-camera_x, -camera_y))
+
+    # Weizen über der Karte, aber unter dem Farmer
+    Weizenlogik.draw(screen, camera_x, camera_y)
 
     # Welt-Position -> Bildschirm-Position umrechnen, nur zum Zeichnen
     player.pos = (world_x - camera_x, world_y - camera_y)

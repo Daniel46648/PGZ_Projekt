@@ -4,6 +4,7 @@ import pygame
 import pgzero.game
 from src import MP
 from src import UI
+from src import Weizenlogik
 
 # Fullscreen ohne Titelleiste
 pgzero.game.DISPLAY_FLAGS = pygame.FULLSCREEN
@@ -23,8 +24,9 @@ def get_money_per_min():
     sales_history.append(now)
 
 
-def update():
+def update(dt):
     MP.update()
+    Weizenlogik.update(dt)
 
 
 def draw():
@@ -33,9 +35,15 @@ def draw():
 
 
 def on_key_down(key):
+    global money
+
     # Escape beendet das Spiel
     if key == keys.ESCAPE:
         raise SystemExit
+
+    # Leertaste erntet das Feld, auf dem der Farmer steht
+    if key == keys.SPACE:
+        money += Weizenlogik.ernten(MP.world_x, MP.world_y)
 
 
 pgzrun.go()
